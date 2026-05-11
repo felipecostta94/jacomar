@@ -1,0 +1,126 @@
+main{
+    padding-top: 192px;
+}
+
+/* BANNERS GERAL(EXCETO HOME) */
+.banner-geral{
+    width: 100%;
+    height: 311px;
+    position: relative;
+}
+.banner-geral picture{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.banner-geral picture img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.banner-geral .absolute{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 50px 0;
+}
+.banner-geral .absolute .container{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.banner-geral .absolute .container h1{
+    color: #fff;
+}
+.banner-geral .absolute .container p{
+    color: #fff;
+}
+/* BANNERS SLIDERS */
+
+
+/* PAGINAÇÃO */
+.paginacao{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.paginacao .lista-paginacao{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.paginacao .lista-paginacao span a, 
+.paginacao .lista-paginacao li a{
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primaria);
+    border: 1px solid #00000033;
+    border-radius: 5px;
+    transition: ease .3s;
+}
+.paginacao .lista-paginacao span a:hover, 
+.paginacao .lista-paginacao li a:hover,
+.paginacao .lista-paginacao li a.active{
+    background-color: var(--cor-2);
+    border: 1px solid var(--cor-2);
+    color: var(--primaria);
+    transition: ease .3s;
+}
+
+
+/* MEDIA DESKTOP */
+@media screen and (max-width: 1600px){
+
+}
+
+@media screen and (max-width: 1440px){
+
+}
+
+@media screen and (max-width: 1366px){
+
+}
+
+@media screen and (max-width: 1280px){
+
+}
+
+
+@media screen and (max-width: 1100px){
+    
+}
+
+/* MOBILE */
+@media screen and (max-width: 1000px){
+    
+}
+
+@media screen and (max-width: 800px){
+    
+}
+
+@media screen and (max-width: 600px){
+    main{
+        padding-top: 144px;
+    }
+    .banner-geral{
+        min-height: 600px;
+    }
+}
+
+@media screen and (max-width: 400px){
+
+}
+
+@media screen and (max-width: 375px){
+
+}
